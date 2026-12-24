@@ -1,0 +1,13 @@
+// Generated Niri theme for rosepine
+layout {
+    focus-ring {
+        width 2
+        active-color "#56949f"
+        inactive-color "#dfdad9"
+    }
+    border {
+        width 2
+        active-color "#56949f"
+        inactive-color "#dfdad9"
+    }
+}

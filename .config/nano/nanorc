@@ -1,0 +1,14 @@
+# Generated Nano configuration for rosepine
+set linenumbers
+set mouse
+set autoindent
+set tabstospaces
+set tabsize 4
+set titlecolor #575279,#56949f
+set statuscolor #575279,#dfdad9
+set selectedcolor #faf4ed,#56949f
+set numbercolor #ea9d34,#faf4ed
+set keycolor #d7827e,#faf4ed
+set stripecolor #cecacd,#f2e9e1
+set separatorcolor #cecacd,#faf4ed
+set errorcolor #575279,#b4637a

@@ -1,0 +1,182 @@
+[ColorEffects:Disabled]
+ChangeSelectionColor=
+Color=56,56,56
+ColorAmount=0
+ColorEffect=0
+ContrastAmount=0.65
+ContrastEffect=1
+Enable=
+IntensityAmount=0.1
+IntensityEffect=2
+
+[ColorEffects:Inactive]
+ChangeSelectionColor=true
+Color=112,111,110
+ColorAmount=0.025
+ColorEffect=2
+ContrastAmount=0.1
+ContrastEffect=2
+Enable=false
+IntensityAmount=0
+IntensityEffect=0
+
+[Colors:Button]
+BackgroundAlternate=237,231,225
+BackgroundNormal=242,233,225
+DecorationFocus=86,148,159
+DecorationHover=86,148,159
+ForegroundActive=86,148,159
+ForegroundInactive=206,202,205
+ForegroundLink=86,148,159
+ForegroundNegative=180,99,122
+ForegroundNeutral=234,157,52
+ForegroundNormal=87,82,121
+ForegroundPositive=40,105,131
+ForegroundVisited=144,122,169
+
+[Colors:Complementary]
+BackgroundAlternate=225,219,213
+BackgroundNormal=237,231,225
+DecorationFocus=86,148,159
+DecorationHover=86,148,159
+ForegroundActive=86,148,159
+ForegroundInactive=206,202,205
+ForegroundLink=86,148,159
+ForegroundNegative=180,99,122
+ForegroundNeutral=234,157,52
+ForegroundNormal=87,82,121
+ForegroundPositive=40,105,131
+ForegroundVisited=144,122,169
+
+[Colors:Header]
+BackgroundAlternate=237,231,225
+BackgroundNormal=242,233,225
+DecorationFocus=86,148,159
+DecorationHover=86,148,159
+ForegroundActive=86,148,159
+ForegroundInactive=206,202,205
+ForegroundLink=86,148,159
+ForegroundNegative=180,99,122
+ForegroundNeutral=234,157,52
+ForegroundNormal=87,82,121
+ForegroundPositive=40,105,131
+ForegroundVisited=144,122,169
+
+[Colors:Header][Inactive]
+BackgroundAlternate=242,233,225
+BackgroundNormal=237,231,225
+DecorationFocus=86,148,159
+DecorationHover=86,148,159
+ForegroundActive=86,148,159
+ForegroundInactive=206,202,205
+ForegroundLink=86,148,159
+ForegroundNegative=180,99,122
+ForegroundNeutral=234,157,52
+ForegroundNormal=87,82,121
+ForegroundPositive=40,105,131
+ForegroundVisited=144,122,169
+
+[Colors:Selection]
+BackgroundAlternate=223,218,217
+BackgroundNormal=223,218,217
+DecorationFocus=86,148,159
+DecorationHover=86,148,159
+ForegroundActive=86,148,159
+ForegroundInactive=206,202,205
+ForegroundLink=86,148,159
+ForegroundNegative=180,99,122
+ForegroundNeutral=234,157,52
+ForegroundNormal=87,82,121
+ForegroundPositive=40,105,131
+ForegroundVisited=144,122,169
+
+[Colors:Tooltip]
+BackgroundAlternate=237,231,225
+BackgroundNormal=242,233,225
+DecorationFocus=86,148,159
+DecorationHover=86,148,159
+ForegroundActive=86,148,159
+ForegroundInactive=206,202,205
+ForegroundLink=86,148,159
+ForegroundNegative=180,99,122
+ForegroundNeutral=234,157,52
+ForegroundNormal=87,82,121
+ForegroundPositive=40,105,131
+ForegroundVisited=144,122,169
+
+[Colors:View]
+BackgroundAlternate=237,231,225
+BackgroundNormal=250,244,237
+DecorationFocus=86,148,159
+DecorationHover=86,148,159
+ForegroundActive=86,148,159
+ForegroundInactive=206,202,205
+ForegroundLink=86,148,159
+ForegroundNegative=180,99,122
+ForegroundNeutral=234,157,52
+ForegroundNormal=87,82,121
+ForegroundPositive=40,105,131
+ForegroundVisited=144,122,169
+
+[Colors:Window]
+BackgroundAlternate=242,233,225
+BackgroundNormal=250,244,237
+DecorationFocus=86,148,159
+DecorationHover=86,148,159
+ForegroundActive=86,148,159
+ForegroundInactive=206,202,205
+ForegroundLink=86,148,159
+ForegroundNegative=180,99,122
+ForegroundNeutral=234,157,52
+ForegroundNormal=87,82,121
+ForegroundPositive=40,105,131
+ForegroundVisited=144,122,169
+
+[General]
+TerminalApplication=xfce4-terminal
+TerminalService=xfce4-terminal.desktop
+ColorScheme=Themes
+
+[Icons]
+Theme=Win11-dark
+
+[KDE]
+AnimationDurationFactor=0.08838834764831843
+LookAndFeelPackage=org.kde.breezedark.desktop
+contrast=4
+frameContrast=0.2
+
+[KFileDialog Settings]
+Allow Expansion=false
+Automatically select filename extension=true
+Breadcrumb Navigation=true
+Decoration position=2
+Show Full Path=false
+Show Inline Previews=true
+Show Preview=false
+Show Speedbar=true
+Show hidden files=true
+Sort by=Name
+Sort directories first=true
+Sort hidden files last=false
+Sort reversed=true
+Speedbar Width=140
+View Style=DetailTree
+
+[KScreen]
+ScreenScaleFactors=DisplayPort-0=1;DisplayPort-1=1;DisplayPort-2=1;HDMI-A-0=1;
+
+[KShortcutsDialog Settings]
+Dialog Size=1536,836
+
+[Shortcuts]
+GotoLine=
+Quit=
+
+[WM]
+activeBackground=242,233,225
+activeBlend=86,148,159
+activeForeground=87,82,121
+inactiveBackground=237,231,225
+inactiveBlend=206,202,205
+inactiveForeground=206,202,205
