@@ -1,0 +1,14 @@
+# Generated Nano configuration for gruvbox
+set linenumbers
+set mouse
+set autoindent
+set tabstospaces
+set tabsize 4
+set titlecolor #d4be98,#7daea3
+set statuscolor #d4be98,#504945
+set selectedcolor #282828,#7daea3
+set numbercolor #d8a657,#282828
+set keycolor #89b482,#282828
+set stripecolor #665c54,#3c3836
+set separatorcolor #665c54,#282828
+set errorcolor #d4be98,#ea6962

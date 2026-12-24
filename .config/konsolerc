@@ -1,0 +1,23 @@
+MenuBar=Disabled
+
+[Desktop Entry]
+DefaultProfile=Profile 1.profile
+
+[General]
+ConfigVersion=1
+
+[MainWindow]
+MenuBar=Disabled
+
+[Notification Messages]
+CloseAllEmptyTabs=true
+CloseAllTabs=true
+CloseSingleTab=true
+ShowPasteHugeTextWarning=false
+
+[Shortcut Schemes]
+Current Scheme=Themes
+
+[UiSettings]
+ColorScheme=Themes
+MenuBar=Disabled

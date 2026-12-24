@@ -1,0 +1,13 @@
+// Generated Niri theme for gruvbox
+layout {
+    focus-ring {
+        width 2
+        active-color "#7daea3"
+        inactive-color "#504945"
+    }
+    border {
+        width 2
+        active-color "#7daea3"
+        inactive-color "#504945"
+    }
+}
