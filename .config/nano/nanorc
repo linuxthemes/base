@@ -1,0 +1,14 @@
+# Generated Nano configuration for matteblack
+set linenumbers
+set mouse
+set autoindent
+set tabstospaces
+set tabsize 4
+set titlecolor #bebebe,#e68e0d
+set statuscolor #bebebe,#2a2a2a
+set selectedcolor #121212,#e68e0d
+set numbercolor #b91c1c,#121212
+set keycolor #bebebe,#121212
+set stripecolor #333333,#1e1e1e
+set separatorcolor #333333,#121212
+set errorcolor #bebebe,#d35f5f

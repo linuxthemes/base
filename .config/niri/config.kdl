@@ -1,0 +1,13 @@
+// Generated Niri theme for matteblack
+layout {
+    focus-ring {
+        width 2
+        active-color "#e68e0d"
+        inactive-color "#2a2a2a"
+    }
+    border {
+        width 2
+        active-color "#e68e0d"
+        inactive-color "#2a2a2a"
+    }
+}
