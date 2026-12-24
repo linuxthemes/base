@@ -1,0 +1,14 @@
+# Generated Nano configuration for dracula
+set linenumbers
+set mouse
+set autoindent
+set tabstospaces
+set tabsize 4
+set titlecolor #ffffff,#8be9fd
+set statuscolor #ffffff,#44475a
+set selectedcolor #282a36,#8be9fd
+set numbercolor #f1fa8c,#282a36
+set keycolor #8be9fd,#282a36
+set stripecolor #6272a4,#343746
+set separatorcolor #6272a4,#282a36
+set errorcolor #ffffff,#ff5555

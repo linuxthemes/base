@@ -1,0 +1,13 @@
+// Generated Niri theme for dracula
+layout {
+    focus-ring {
+        width 2
+        active-color "#8be9fd"
+        inactive-color "#44475a"
+    }
+    border {
+        width 2
+        active-color "#8be9fd"
+        inactive-color "#44475a"
+    }
+}
