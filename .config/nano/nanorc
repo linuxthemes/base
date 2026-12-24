@@ -1,0 +1,14 @@
+# Generated Nano configuration for base
+set linenumbers
+set mouse
+set autoindent
+set tabstospaces
+set tabsize 4
+set titlecolor #ffffff,#64d0f0
+set statuscolor #ffffff,#b5d5ff
+set selectedcolor #171717,#64d0f0
+set numbercolor #f3f167,#171717
+set keycolor #00dadf,#171717
+set stripecolor #555555,#262626
+set separatorcolor #555555,#171717
+set errorcolor #ffffff,#bb0000

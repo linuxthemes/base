@@ -1,0 +1,13 @@
+// Generated Niri theme for base
+layout {
+    focus-ring {
+        width 2
+        active-color "#64d0f0"
+        inactive-color "#b5d5ff"
+    }
+    border {
+        width 2
+        active-color "#64d0f0"
+        inactive-color "#b5d5ff"
+    }
+}

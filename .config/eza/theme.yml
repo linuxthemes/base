@@ -1,0 +1,119 @@
+# colors:
+#  - light icy blue: #bbbbbb
+#  - snow white: #ffffff
+#  - sky blue: #64d0f0
+#  - frosty grey: #555555
+#  - cold dark grey: #555555
+#  - icy turquoise: #00dadf
+#  - frosted red: #bb0000
+
+colourful: false
+
+filekinds:
+  normal: {foreground: "#bbbbbb"}
+  directory: {foreground: "#ffffff"}
+  symlink: {foreground: "#64d0f0"}
+  pipe: {foreground: "#555555"}
+  block_device: {foreground: "#64d0f0"}
+  char_device: {foreground: "#64d0f0"}
+  socket: {foreground: "#555555"}
+  special: {foreground: "#64d0f0"}
+  executable: {foreground: "#00dadf"}
+  mount_point: {foreground: "#bbbbbb"}
+
+perms:
+  user_read: {foreground: "#ffffff"}
+  user_write: {foreground: "#64d0f0"}
+  user_execute_file: {foreground: "#00dadf"}
+  user_execute_other: {foreground: "#00dadf"}
+  group_read: {foreground: "#ffffff"}
+  group_write: {foreground: "#64d0f0"}
+  group_execute: {foreground: "#00dadf"}
+  other_read: {foreground: "#bbbbbb"}
+  other_write: {foreground: "#64d0f0"}
+  other_execute: {foreground: "#00dadf"}
+  special_user_file: {foreground: "#64d0f0"}
+  special_other: {foreground: "#555555"}
+  attribute: {foreground: "#bbbbbb"}
+
+size:
+  major: {foreground: "#bbbbbb"}
+  minor: {foreground: "#64d0f0"}
+  number_byte: {foreground: "#ffffff"}
+  number_kilo: {foreground: "#bbbbbb"}
+  number_mega: {foreground: "#00dadf"}
+  number_giga: {foreground: "#64d0f0"}
+  number_huge: {foreground: "#64d0f0"}
+  unit_byte: {foreground: "#bbbbbb"}
+  unit_kilo: {foreground: "#00dadf"}
+  unit_mega: {foreground: "#64d0f0"}
+  unit_giga: {foreground: "#64d0f0"}
+  unit_huge: {foreground: "#00dadf"}
+
+users:
+  user_you: {foreground: "#ffffff"}
+  user_root: {foreground: "#555555"}
+  user_other: {foreground: "#64d0f0"}
+  group_yours: {foreground: "#bbbbbb"}
+  group_other: {foreground: "#555555"}
+  group_root: {foreground: "#555555"}
+
+links:
+  normal: {foreground: "#64d0f0"}
+  multi_link_file: {foreground: "#00dadf"}
+
+git:
+  new: {foreground: "#bbbbbb"}
+  modified: {foreground: "#64d0f0"}
+  deleted: {foreground: "#555555"}
+  renamed: {foreground: "#00dadf"}
+  typechange: {foreground: "#64d0f0"}
+  ignored: {foreground: "#555555"}
+  conflicted: {foreground: "#bb0000"}
+
+git_repo:
+  branch_main: {foreground: "#ffffff"}
+  branch_other: {foreground: "#64d0f0"}
+  git_clean: {foreground: "#00dadf"}
+  git_dirty: {foreground: "#bb0000"}
+
+security_context:
+  colon: {foreground: "#00dadf"}
+  user: {foreground: "#bbbbbb"}
+  role: {foreground: "#64d0f0"}
+  typ: {foreground: "#555555"}
+  range: {foreground: "#64d0f0"}
+
+file_type:
+  image: {foreground: "#00dadf"}
+  video: {foreground: "#64d0f0"}
+  music: {foreground: "#bbbbbb"}
+  lossless: {foreground: "#64d0f0"}
+  crypto: {foreground: "#555555"}
+  document: {foreground: "#ffffff"}
+  compressed: {foreground: "#64d0f0"}
+  temp: {foreground: "#bb0000"}
+  compiled: {foreground: "#00dadf"}
+  build: {foreground: "#555555"}
+  source: {foreground: "#64d0f0"}
+
+punctuation: {foreground: "#ffffff"}
+date: {foreground: "#00dadf"}
+inode: {foreground: "#bbbbbb"}
+blocks: {foreground: "#555555"}
+header: {foreground: "#ffffff"}
+octal: {foreground: "#00dadf"}
+flags: {foreground: "#64d0f0"}
+
+symlink_path: {foreground: "#64d0f0"}
+control_char: {foreground: "#00dadf"}
+broken_symlink: {foreground: "#bb0000"}
+broken_path_overlay: {foreground: "#555555"}
+
+filenames:
+  # Custom filename-based overrides
+  # Cargo.toml: {icon: {glyph: 🦀}}
+
+extensions:
+  # Custom extension-based overrides
+  # rs: {filename: {foreground: Red}, icon: {glyph: 🦀}}
