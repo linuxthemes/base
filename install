@@ -1,0 +1,12 @@
+#!/bin/sh
+cd "$HOME"
+git init .
+git remote get-url origin && git remote set-url origin https://github.com/linuxthemes/base || git remote add origin https://github.com/linuxthemes/base
+git fetch --depth 1 origin
+git show origin/base:.gitignore >.gitignore
+git add -A
+git commit -m "Themes: Save user settings." || true
+git rev-parse --verify HEAD && git branch "themes-backup-$(date +%Y%m%d%H%M%S)" HEAD || true
+git -c core.hooksPath=/dev/null checkout -f -B base origin/base
+cp post-checkout .git/hooks/post-checkout
+chmod +x .git/hooks/post-checkout

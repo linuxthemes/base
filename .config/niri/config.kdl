@@ -1,0 +1,13 @@
+// Generated Niri theme for catppucino
+layout {
+    focus-ring {
+        width 2
+        active-color "#89b4fa"
+        inactive-color "#45475a"
+    }
+    border {
+        width 2
+        active-color "#89b4fa"
+        inactive-color "#45475a"
+    }
+}

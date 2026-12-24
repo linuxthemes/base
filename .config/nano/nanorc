@@ -1,0 +1,14 @@
+# Generated Nano configuration for catppucino
+set linenumbers
+set mouse
+set autoindent
+set tabstospaces
+set tabsize 4
+set titlecolor #cdd6f4,#89b4fa
+set statuscolor #cdd6f4,#45475a
+set selectedcolor #1e1e2e,#89b4fa
+set numbercolor #f9e2af,#1e1e2e
+set keycolor #94e2d5,#1e1e2e
+set stripecolor #585b70,#313244
+set separatorcolor #585b70,#1e1e2e
+set errorcolor #cdd6f4,#f38ba8
