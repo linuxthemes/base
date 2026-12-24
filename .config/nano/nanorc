@@ -1,0 +1,14 @@
+# Generated Nano configuration for nord
+set linenumbers
+set mouse
+set autoindent
+set tabstospaces
+set tabsize 4
+set titlecolor #d8dee9,#81a1c1
+set statuscolor #d8dee9,#434c5e
+set selectedcolor #2e3440,#81a1c1
+set numbercolor #ebcb8b,#2e3440
+set keycolor #88c0d0,#2e3440
+set stripecolor #4c566a,#3b4252
+set separatorcolor #4c566a,#2e3440
+set errorcolor #d8dee9,#bf616a

@@ -1,0 +1,139 @@
+{
+    "telemetry.feedback.enabled": false,
+    "telemetry.editStats.enabled": false,
+    "telemetry.telemetryLevel": "off",
+    "chat.commandCenter.enabled": false,
+    "security.workspace.trust.untrustedFiles": "open",
+    "extensions.ignoreRecommendations": true,
+    "window.confirmSaveUntitledWorkspace": false,
+    "git.openRepositoryInParentFolders": "always",
+    "git.enableSmartCommit": true,
+    "git.confirmSync": false,
+    "workbench.startupEditor": "none",
+    "workbench.tree.enableStickyScroll": false,
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "workbench.iconTheme": "vscode-icons",
+    "workbench.colorCustomizations": {
+        "editor.background": "#2e3440",
+        "editor.foreground": "#d8dee9",
+        "editorCursor.foreground": "#d8dee9",
+        "editor.selectionBackground": "#434c5e",
+        "editor.lineHighlightBackground": "#3b4252",
+        "editorLineNumber.foreground": "#4c566a",
+        "editorLineNumber.activeForeground": "#81a1c1",
+        "activityBar.background": "#222730",
+        "activityBar.foreground": "#d8dee9",
+        "activityBar.activeBorder": "#81a1c1",
+        "sideBar.background": "#2e3440",
+        "sideBar.foreground": "#d8dee9",
+        "sideBarSectionHeader.background": "#3b4252",
+        "statusBar.background": "#3b4252",
+        "statusBar.foreground": "#d8dee9",
+        "statusBar.noFolderBackground": "#3b4252",
+        "statusBar.debuggingBackground": "#bf616a",
+        "titleBar.activeBackground": "#222730",
+        "titleBar.activeForeground": "#d8dee9",
+        "titleBar.inactiveBackground": "#191c23",
+        "titleBar.inactiveForeground": "#4c566a",
+        "tab.activeBackground": "#2e3440",
+        "tab.activeForeground": "#d8dee9",
+        "tab.inactiveBackground": "#222730",
+        "tab.inactiveForeground": "#4c566a",
+        "tab.activeBorderTop": "#81a1c1",
+        "button.background": "#81a1c1",
+        "button.foreground": "#2e3440",
+        "list.activeSelectionBackground": "#434c5e",
+        "list.activeSelectionForeground": "#d8dee9",
+        "list.hoverBackground": "#3b4252",
+        "input.background": "#3b4252",
+        "input.foreground": "#d8dee9",
+        "input.border": "#434c5e",
+        "dropdown.background": "#3b4252",
+        "dropdown.foreground": "#d8dee9",
+        "focusBorder": "#81a1c1",
+        "badge.background": "#81a1c1",
+        "badge.foreground": "#2e3440",
+        "terminal.background": "#000000",
+        "terminal.foreground": "#d8dee9",
+        "terminalCursor.foreground": "#d8dee9",
+        "terminal.selectionBackground": "#434c5e",
+        "terminal.ansiBlack": "#2e3440",
+        "terminal.ansiRed": "#bf616a",
+        "terminal.ansiGreen": "#a3be8c",
+        "terminal.ansiYellow": "#ebcb8b",
+        "terminal.ansiBlue": "#81a1c1",
+        "terminal.ansiMagenta": "#b48ead",
+        "terminal.ansiCyan": "#88c0d0",
+        "terminal.ansiWhite": "#d8dee9",
+        "terminal.ansiBrightBlack": "#4c566a",
+        "terminal.ansiBrightRed": "#bf616a",
+        "terminal.ansiBrightGreen": "#a3be8c",
+        "terminal.ansiBrightYellow": "#ebcb8b",
+        "terminal.ansiBrightBlue": "#81a1c1",
+        "terminal.ansiBrightMagenta": "#b48ead",
+        "terminal.ansiBrightCyan": "#8fbcbb",
+        "terminal.ansiBrightWhite": "#d8dee9"
+    },
+    "workbench.editorAssociations": {
+        "*.svg": "default"
+    },
+    "explorer.confirmDelete": false,
+    "explorer.compactFolders": false,
+    "explorer.confirmPasteNative": false,
+    "explorer.confirmDragAndDrop": false,
+    "editor.inlayHints.enabled": "off",
+    "editor.detectIndentation": false,
+    "editor.stickyScroll.enabled": false,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.fontFamily": "\"Hack Nerd Font\", Consolas, monospace",
+    "[css]": {
+        "editor.defaultFormatter": "vscode.css-language-features"
+    },
+    "[html]": {
+        "editor.defaultFormatter": "vscode.html-language-features"
+    },
+    "[astro]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[typescript]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features",
+        "editor.tabSize": 4,
+        "editor.insertSpaces": false // Set to true if you want 4 spaces instead of hard tabs
+    },
+    "[typescriptreact]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features",
+        "editor.tabSize": 4,
+        "editor.insertSpaces": false
+    },
+    "[javascript]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features"
+    },
+    "[json]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "[elixir]": {
+        "editor.defaultFormatter": "JakeBecker.elixir-ls",
+        "editor.formatOnSave": true,
+        // "editor.insertSpaces": false, // ← CRITICAL: Use tabs, not spaces
+        "editor.tabSize": 4,
+    },
+    "terminal.integrated.stickyScroll.enabled": false,
+    "[phoenix-heex]": {
+        "editor.defaultFormatter": "JakeBecker.elixir-ls"
+    },
+    "explorer.autoReveal": false,
+    "workbench.settings.applyToAllProfiles": [],
+    "[jsonc]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "chat.disableAIFeatures": true,
+    "[eex]": {
+        "editor.defaultFormatter": "JakeBecker.elixir-ls"
+    },
+    "js/ts.updateImportsOnFileMove.enabled": "never",
+    "http.systemCertificatesNode": true,
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.black-formatter"
+    },
+    "workbench.colorTheme": "Nord",
+}
