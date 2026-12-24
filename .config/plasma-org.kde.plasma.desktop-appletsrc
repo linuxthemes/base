@@ -34,6 +34,9 @@ sortMode=-1
 [Containments][144][Wallpaper][org.kde.image][General]
 Image=~/Pictures/nord/0-city-view.webp
 
+[Containments][145][Wallpaper][org.kde.image][General]
+Image=file:///home/user1/Pictures/nord/0-city-view.webp
+
 [Containments][27]
 activityId=
 formfactor=2
