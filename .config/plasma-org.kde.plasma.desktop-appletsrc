@@ -9,7 +9,7 @@ DialogHeight=630
 DialogWidth=810
 
 [Containments][1][Wallpaper][org.kde.image][General]
-Image=~/Pictures/nord/0-city-view.webp
+Image=~/Pictures/nord/1-black-moon.jpg
 
 [Containments][102][Applets][103][Configuration]
 PreloadWeight=60
@@ -32,7 +32,7 @@ positions={"1536x864":["2","14","desktop:/Jordan Williams.pdf","0","0","desktop:
 sortMode=-1
 
 [Containments][144][Wallpaper][org.kde.image][General]
-Image=~/Pictures/nord/0-city-view.webp
+Image=~/Pictures/nord/1-black-moon.jpg
 
 [Containments][145][Wallpaper][org.kde.image][General]
 Image=file:///home/user1/Pictures/nord/1-black-moon.jpg
