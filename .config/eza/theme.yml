@@ -1,0 +1,119 @@
+# colors:
+#  - light icy blue: #d3c6aa
+#  - snow white: #d3c6aa
+#  - sky blue: #7fbbb3
+#  - frosty grey: #475258
+#  - cold dark grey: #4f585e
+#  - icy turquoise: #83c092
+#  - frosted red: #e67e80
+
+colourful: false
+
+filekinds:
+  normal: {foreground: "#d3c6aa"}
+  directory: {foreground: "#d3c6aa"}
+  symlink: {foreground: "#7fbbb3"}
+  pipe: {foreground: "#475258"}
+  block_device: {foreground: "#7fbbb3"}
+  char_device: {foreground: "#7fbbb3"}
+  socket: {foreground: "#4f585e"}
+  special: {foreground: "#7fbbb3"}
+  executable: {foreground: "#83c092"}
+  mount_point: {foreground: "#d3c6aa"}
+
+perms:
+  user_read: {foreground: "#d3c6aa"}
+  user_write: {foreground: "#7fbbb3"}
+  user_execute_file: {foreground: "#83c092"}
+  user_execute_other: {foreground: "#83c092"}
+  group_read: {foreground: "#d3c6aa"}
+  group_write: {foreground: "#7fbbb3"}
+  group_execute: {foreground: "#83c092"}
+  other_read: {foreground: "#d3c6aa"}
+  other_write: {foreground: "#7fbbb3"}
+  other_execute: {foreground: "#83c092"}
+  special_user_file: {foreground: "#7fbbb3"}
+  special_other: {foreground: "#4f585e"}
+  attribute: {foreground: "#d3c6aa"}
+
+size:
+  major: {foreground: "#d3c6aa"}
+  minor: {foreground: "#7fbbb3"}
+  number_byte: {foreground: "#d3c6aa"}
+  number_kilo: {foreground: "#d3c6aa"}
+  number_mega: {foreground: "#83c092"}
+  number_giga: {foreground: "#7fbbb3"}
+  number_huge: {foreground: "#7fbbb3"}
+  unit_byte: {foreground: "#d3c6aa"}
+  unit_kilo: {foreground: "#83c092"}
+  unit_mega: {foreground: "#7fbbb3"}
+  unit_giga: {foreground: "#7fbbb3"}
+  unit_huge: {foreground: "#83c092"}
+
+users:
+  user_you: {foreground: "#d3c6aa"}
+  user_root: {foreground: "#4f585e"}
+  user_other: {foreground: "#7fbbb3"}
+  group_yours: {foreground: "#d3c6aa"}
+  group_other: {foreground: "#4f585e"}
+  group_root: {foreground: "#4f585e"}
+
+links:
+  normal: {foreground: "#7fbbb3"}
+  multi_link_file: {foreground: "#83c092"}
+
+git:
+  new: {foreground: "#d3c6aa"}
+  modified: {foreground: "#7fbbb3"}
+  deleted: {foreground: "#4f585e"}
+  renamed: {foreground: "#83c092"}
+  typechange: {foreground: "#7fbbb3"}
+  ignored: {foreground: "#4f585e"}
+  conflicted: {foreground: "#e67e80"}
+
+git_repo:
+  branch_main: {foreground: "#d3c6aa"}
+  branch_other: {foreground: "#7fbbb3"}
+  git_clean: {foreground: "#83c092"}
+  git_dirty: {foreground: "#e67e80"}
+
+security_context:
+  colon: {foreground: "#83c092"}
+  user: {foreground: "#d3c6aa"}
+  role: {foreground: "#7fbbb3"}
+  typ: {foreground: "#4f585e"}
+  range: {foreground: "#7fbbb3"}
+
+file_type:
+  image: {foreground: "#83c092"}
+  video: {foreground: "#7fbbb3"}
+  music: {foreground: "#d3c6aa"}
+  lossless: {foreground: "#7fbbb3"}
+  crypto: {foreground: "#4f585e"}
+  document: {foreground: "#d3c6aa"}
+  compressed: {foreground: "#7fbbb3"}
+  temp: {foreground: "#e67e80"}
+  compiled: {foreground: "#83c092"}
+  build: {foreground: "#4f585e"}
+  source: {foreground: "#7fbbb3"}
+
+punctuation: {foreground: "#d3c6aa"}
+date: {foreground: "#83c092"}
+inode: {foreground: "#d3c6aa"}
+blocks: {foreground: "#4f585e"}
+header: {foreground: "#d3c6aa"}
+octal: {foreground: "#83c092"}
+flags: {foreground: "#7fbbb3"}
+
+symlink_path: {foreground: "#7fbbb3"}
+control_char: {foreground: "#83c092"}
+broken_symlink: {foreground: "#e67e80"}
+broken_path_overlay: {foreground: "#4f585e"}
+
+filenames:
+  # Custom filename-based overrides
+  # Cargo.toml: {icon: {glyph: 🦀}}
+
+extensions:
+  # Custom extension-based overrides
+  # rs: {filename: {foreground: Red}, icon: {glyph: 🦀}}

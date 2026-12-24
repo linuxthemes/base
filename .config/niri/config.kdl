@@ -1,0 +1,13 @@
+// Generated Niri theme for everforest
+layout {
+    focus-ring {
+        width 2
+        active-color "#7fbbb3"
+        inactive-color "#3d484d"
+    }
+    border {
+        width 2
+        active-color "#7fbbb3"
+        inactive-color "#3d484d"
+    }
+}

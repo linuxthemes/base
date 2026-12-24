@@ -1,0 +1,14 @@
+# Generated Nano configuration for everforest
+set linenumbers
+set mouse
+set autoindent
+set tabstospaces
+set tabsize 4
+set titlecolor #d3c6aa,#7fbbb3
+set statuscolor #d3c6aa,#3d484d
+set selectedcolor #2d353b,#7fbbb3
+set numbercolor #dbbc7f,#2d353b
+set keycolor #83c092,#2d353b
+set stripecolor #475258,#343f44
+set separatorcolor #475258,#2d353b
+set errorcolor #d3c6aa,#e67e80
