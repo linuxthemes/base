@@ -1,0 +1,163 @@
+#!/bin/sh
+
+# Not a graphical session (SSH / headless / container) -> nothing to reload
+[ -n "$DISPLAY" ] || [ -n "$WAYLAND_DISPLAY" ] || exit 0
+
+root="$(git rev-parse --show-toplevel 2>/dev/null || printf '%s' "$HOME")"
+tmp="$(mktemp "${TMPDIR:-/tmp}/themes-post-checkout.XXXXXX" 2>/dev/null || true)"
+trap '[ -n "$tmp" ] && rm -f "$tmp"' 0 HUP INT TERM
+
+restart() {
+    command -v "$1" >/dev/null 2>&1 || return 0
+    nohup "$@" >/dev/null 2>&1 &
+}
+
+reload() {
+    command -v "$1" >/dev/null 2>&1 || return 0
+    "$@" >/dev/null 2>&1
+}
+
+trim() {
+    printf '%s' "$1" | sed 's/^[[:space:]]*//;s/[[:space:]]*$//'
+}
+
+resolve_path() {
+    path="$1"
+    case "$path" in
+        file://*) path="${path#file://}" ;;
+        file:*)   path="${path#file:}" ;;
+    esac
+    case "$path" in
+        "~/"*)      path="$HOME/${path#??}" ;;
+        '$HOME/'*)  path="$HOME/${path#\$HOME/}" ;;
+    esac
+    printf '%s' "$path"
+}
+
+# Read candidate paths on stdin and print the first one that exists locally.
+first_image() {
+    while IFS= read -r raw; do
+        raw="$(trim "$raw")"
+        [ -n "$raw" ] || continue
+        candidate="$(resolve_path "$raw")"
+        if [ -f "$candidate" ]; then
+            printf '%s' "$candidate"
+            return 0
+        fi
+    done
+    return 1
+}
+
+apply_kde_props() {
+    appletsrc="$root/.config/plasma-org.kde.plasma.desktop-appletsrc"
+    if cp "$appletsrc" "$tmp" 2>/dev/null; then
+        reload plasma-apply-wallpaperimage "$1"
+        cmp -s "$appletsrc" "$tmp" 2>/dev/null || cp "$tmp" "$appletsrc" 2>/dev/null
+    else
+        reload plasma-apply-wallpaperimage "$1"
+    fi
+}
+
+apply_kde() {
+    appletsrc="$root/.config/plasma-org.kde.plasma.desktop-appletsrc"
+    image="$(sed -n 's/^Image=//p' "$appletsrc" 2>/dev/null | first_image)"
+    if [ -n "$image" ]; then
+        if command -v plasma-apply-wallpaperimage >/dev/null 2>&1; then
+            apply_kde_props "$image"
+        else
+            echo "post-checkout: plasma-apply-wallpaperimage not found; wallpaper not reloaded" >&2
+        fi
+    fi
+
+    kdeglobals="$root/.config/kdeglobals"
+    scheme="$(sed -n '/^\[General\]/,/^\[/ s/^ColorScheme=//p' "$kdeglobals" 2>/dev/null | head -n 1)"
+    if [ -n "$scheme" ] && command -v plasma-apply-colorscheme >/dev/null 2>&1; then
+        reload plasma-apply-colorscheme "$scheme"
+    fi
+}
+
+apply_xfce_props() {
+    xfconf-query -c xfce4-desktop -l 2>/dev/null | while IFS= read -r prop; do
+        case "$prop" in
+            */last-image|*/image-path)
+                xfconf-query -c xfce4-desktop -p "$prop" -s "$1" >/dev/null 2>&1 || true
+                ;;
+        esac
+    done
+}
+
+apply_xfce() {
+    desktop="$root/.config/xfce4/xfconf/xfce-perchannel-xml/xfce4-desktop.xml"
+    image="$(
+        grep -oE 'name="(last-image|image-path)" type="string" value="[^"]*"' "$desktop" 2>/dev/null |
+            sed -E 's/.*value="([^"]*)".*/\1/' |
+            first_image
+    )"
+    if [ -n "$image" ]; then
+        if command -v xfconf-query >/dev/null 2>&1; then
+            if cp "$desktop" "$tmp" 2>/dev/null; then
+                apply_xfce_props "$image"
+                cmp -s "$desktop" "$tmp" 2>/dev/null || cp "$tmp" "$desktop" 2>/dev/null
+            else
+                apply_xfce_props "$image"
+            fi
+        else
+            echo "post-checkout: xfconf-query not found; XFCE wallpaper not reloaded" >&2
+        fi
+        reload xfdesktop --reload
+    fi
+}
+
+apply_hyprland() {
+    conf="$root/.config/hypr/hyprpaper.conf"
+    image="$(
+        {
+            sed -n 's/^[[:space:]]*wallpaper[[:space:]]*=[[:space:]]*[^,]*,//p' "$conf" 2>/dev/null
+            sed -n 's/^[[:space:]]*preload[[:space:]]*=[[:space:]]*//p' "$conf" 2>/dev/null
+        } | first_image
+    )"
+    if [ -n "$image" ] && command -v hyprctl >/dev/null 2>&1; then
+        hyprctl hyprpaper preload "$image" >/dev/null 2>&1 || true
+        if ! hyprctl hyprpaper reload ",$image" >/dev/null 2>&1; then
+            restart hyprpaper
+        fi
+    fi
+    reload hyprctl reload
+}
+
+DESKTOP="$(printf '%s' "${XDG_CURRENT_DESKTOP:-}" | tr '[:upper:]' '[:lower:]')"
+
+case "$DESKTOP" in
+    *kde*|*plasma*)   apply_kde ;;
+    *gnome*|*ubuntu*)
+        if [ -n "$WAYLAND_DISPLAY" ]; then
+            reload busctl --user call org.gnome.Shell /org/gnome/Shell \
+                org.gnome.Shell Eval s 'Meta.restart("themes")'
+        else
+            restart gnome-shell --replace
+        fi
+        ;;
+    *xfce*)
+        reload xfce4-panel -r
+        apply_xfce
+        ;;
+    *cinnamon*)       restart cinnamon --replace ;;
+    *mate*)           restart mate-panel --replace ;;
+    *budgie*)         restart budgie-panel --replace ;;
+    *pantheon*|*elementary*) restart io.elementary.wingpanel --replace ;;
+    *lxqt*)           restart lxqt-panel ;;
+    *lxde*|*lubuntu*) restart lxpanel ;;
+    *deepin*)         restart dde-desktop ;;
+    *cosmic*)         echo "post-checkout: COSMIC restart not supported yet" >&2 ;;
+    *hyprland*)       apply_hyprland ;;
+    *sway*)           reload swaymsg reload ;;
+    *i3*)             reload i3-msg reload ;;
+    *openbox*)        reload openbox --reconfigure ;;
+    *bspwm*)          reload bspc wm -r ;;
+    *awesome*)        reload awesome-client 'awesome.restart()' ;;
+    *dwm*)            echo "post-checkout: dwm - recompile/restart manually" >&2 ;;
+    *)
+        echo "post-checkout: no reload rule for \"$XDG_CURRENT_DESKTOP\"" >&2 ;;
+esac
+
+exit 0

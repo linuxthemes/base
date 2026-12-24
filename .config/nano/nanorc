@@ -1,0 +1,14 @@
+# Generated Nano configuration for tokoyo
+set linenumbers
+set mouse
+set autoindent
+set tabstospaces
+set tabsize 4
+set titlecolor #c0caf5,#7aa2f7
+set statuscolor #c0caf5,#292e42
+set selectedcolor #1a1b26,#7aa2f7
+set numbercolor #e0af68,#1a1b26
+set keycolor #449dab,#1a1b26
+set stripecolor #414868,#24283b
+set separatorcolor #414868,#1a1b26
+set errorcolor #c0caf5,#f7768e

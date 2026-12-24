@@ -1,0 +1,13 @@
+// Generated Niri theme for tokoyo
+layout {
+    focus-ring {
+        width 2
+        active-color "#7aa2f7"
+        inactive-color "#292e42"
+    }
+    border {
+        width 2
+        active-color "#7aa2f7"
+        inactive-color "#292e42"
+    }
+}
