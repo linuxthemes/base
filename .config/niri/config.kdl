@@ -1,0 +1,13 @@
+// Generated Niri theme for github
+layout {
+    focus-ring {
+        width 2
+        active-color "#4493f8"
+        inactive-color "#264f78"
+    }
+    border {
+        width 2
+        active-color "#4493f8"
+        inactive-color "#264f78"
+    }
+}

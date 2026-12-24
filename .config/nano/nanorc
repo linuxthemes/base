@@ -1,0 +1,14 @@
+# Generated Nano configuration for github
+set linenumbers
+set mouse
+set autoindent
+set tabstospaces
+set tabsize 4
+set titlecolor #ffffff,#4493f8
+set statuscolor #ffffff,#264f78
+set selectedcolor #0d1117,#4493f8
+set numbercolor #d29922,#0d1117
+set keycolor #39c5cf,#0d1117
+set stripecolor #3d444d,#212830
+set separatorcolor #3d444d,#0d1117
+set errorcolor #ffffff,#f85149
