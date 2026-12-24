@@ -1,0 +1,14 @@
+# Generated Nano configuration for hackerman
+set linenumbers
+set mouse
+set autoindent
+set tabstospaces
+set tabsize 4
+set titlecolor #ddf7ff,#82fb9c
+set statuscolor #ddf7ff,#1f253a
+set selectedcolor #0b0c16,#82fb9c
+set numbercolor #50f7d4,#0b0c16
+set keycolor #7cf8f7,#0b0c16
+set stripecolor #2d3450,#151828
+set separatorcolor #2d3450,#0b0c16
+set errorcolor #ddf7ff,#50f872

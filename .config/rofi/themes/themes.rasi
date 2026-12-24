@@ -1,0 +1,42 @@
+* {
+    bg: #0b0c16;
+    bg-alt: #151828;
+    fg: #ddf7ff;
+    fg-alt: #ddf7ff;
+    muted: #2d3450;
+    accent: #82fb9c;
+    urgent: #50f872;
+    active: #4fe88f;
+    selected: #1f253a;
+    background-color: @bg;
+    text-color: @fg;
+    border: 0;
+    border-radius: 14px;
+    margin: 0;
+    padding: 12px;
+    spacing: 8px;
+    font: "JetBrainsMono Nerd Font 12";
+}
+window {
+    background-color: @bg;
+    border: 2px solid;
+    border-color: @accent;
+    border-radius: 14px;
+    padding: 12px;
+    width: 42%;
+}
+inputbar {
+    background-color: @bg-alt;
+    border-radius: 10px;
+    padding: 8px;
+    children: [ prompt, entry ];
+}
+prompt { background-color: @bg-alt; text-color: @accent; }
+entry { background-color: @bg-alt; text-color: @fg; caret-color: @accent; }
+listview { background-color: @bg; padding: 6px; lines: 10; scrollbar: true; }
+element { padding: 8px; border-radius: 8px; }
+element normal.normal { background-color: @bg; text-color: @fg; }
+element alternate.normal { background-color: @bg-alt; text-color: @fg; }
+element selected.normal { background-color: @selected; text-color: @fg-alt; }
+element-text { background-color: inherit; text-color: inherit; }
+scrollbar { background-color: @bg-alt; handle-color: @accent; }

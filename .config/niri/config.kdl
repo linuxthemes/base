@@ -1,0 +1,13 @@
+// Generated Niri theme for hackerman
+layout {
+    focus-ring {
+        width 2
+        active-color "#82fb9c"
+        inactive-color "#1f253a"
+    }
+    border {
+        width 2
+        active-color "#82fb9c"
+        inactive-color "#1f253a"
+    }
+}
