@@ -1,0 +1,13 @@
+// Generated Niri theme for jade
+layout {
+    focus-ring {
+        width 2
+        active-color "#8bcbb1"
+        inactive-color "#2b5147"
+    }
+    border {
+        width 2
+        active-color "#8bcbb1"
+        inactive-color "#2b5147"
+    }
+}

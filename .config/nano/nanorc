@@ -1,0 +1,14 @@
+# Generated Nano configuration for jade
+set linenumbers
+set mouse
+set autoindent
+set tabstospaces
+set tabsize 4
+set titlecolor #f0faf4,#8bcbb1
+set statuscolor #f0faf4,#2b5147
+set selectedcolor #142620,#8bcbb1
+set numbercolor #c5cc91,#142620
+set keycolor #86c7c5,#142620
+set stripecolor #64887b,#203b31
+set separatorcolor #64887b,#142620
+set errorcolor #f0faf4,#d88d91

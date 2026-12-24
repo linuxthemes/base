@@ -1,0 +1,25 @@
+<?xml version="1.1" encoding="UTF-8"?>
+
+<channel name="xfce4-terminal" version="1.0">
+  <property name="misc-menubar-default" type="bool" value="false"/>
+  <property name="misc-borders-default" type="bool" value="true"/>
+  <property name="misc-default-geometry" type="string" value="90x36"/>
+  <property name="background-mode" type="string" value="TERMINAL_BACKGROUND_TRANSPARENT"/>
+  <property name="background-darkness" type="double" value="0.5"/>
+  <property name="misc-show-unsafe-paste-dialog" type="bool" value="false"/>
+  <property name="scrolling-on-keystroke" type="bool" value="true"/>
+  <property name="scrolling-bar" type="string" value="TERMINAL_SCROLLBAR_NONE"/>
+  <property name="font-name" type="string" value="Monospace 14"/>
+  <property name="misc-confirm-close" type="bool" value="false"/>
+  <property name="misc-cursor-shape" type="string" value="TERMINAL_CURSOR_SHAPE_UNDERLINE"/>
+  <property name="title-mode" type="string" value="TERMINAL_TITLE_REPLACE"/>
+  <property name="color-use-theme" type="bool" value="false"/>
+  <property name="color-foreground-use-default" type="bool" value="false"/>
+  <property name="color-background-use-default" type="bool" value="false"/>
+  <property name="color-cursor-use-default" type="bool" value="false"/>
+  <property name="color-selection-use-default" type="bool" value="false"/>
+  <property name="color-foreground" type="string" value="#dfede5"/>
+  <property name="color-background" type="string" value="#142620"/>
+  <property name="color-cursor" type="string" value="#f0faf4"/>
+  <property name="color-palette" type="string" value="#142620;#d88d91;#8bcbb1;#c5cc91;#96b7d0;#b7a1c8;#86c7c5;#dfede5;#64887b;#e6a6aa;#a7dfc5;#dce1ac;#b0cde3;#cfbce0;#a2dcda;#f0faf4"/>
+</channel>
