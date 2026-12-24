@@ -1,0 +1,74 @@
+#!/bin/sh
+
+# Not a graphical session (SSH / headless / container) -> nothing to reload
+[ -n "$DISPLAY" ] || [ -n "$WAYLAND_DISPLAY" ] || exit 0
+
+restart() {
+    command -v "$1" >/dev/null 2>&1 || return 0
+    nohup "$@" >/dev/null 2>&1 &
+}
+
+reload() {
+    command -v "$1" >/dev/null 2>&1 || return 0
+    "$@" >/dev/null 2>&1
+}
+
+apply_kde() {
+    root="$(git rev-parse --show-toplevel 2>/dev/null || printf '%s' "$HOME")"
+
+    applets="$root/.config/plasma-org.kde.plasma.desktop-appletsrc"
+    image="$(sed -n 's/^Image=//p' "$applets" 2>/dev/null | head -n 1)"
+    case "$image" in
+        "~/"*) image="$HOME/${image#??}" ;;
+    esac
+    if [ -n "$image" ] && [ -f "$image" ]; then
+        if command -v plasma-apply-wallpaperimage >/dev/null 2>&1; then
+            reload plasma-apply-wallpaperimage "$image"
+        else
+            echo "post-checkout: plasma-apply-wallpaperimage not found; wallpaper not reloaded" >&2
+        fi
+    fi
+
+    kdeglobals="$root/.config/kdeglobals"
+    scheme="$(sed -n '/^\[General\]/,/^\[/ s/^ColorScheme=//p' "$kdeglobals" 2>/dev/null | head -n 1)"
+    if [ -n "$scheme" ] && command -v plasma-apply-colorscheme >/dev/null 2>&1; then
+        reload plasma-apply-colorscheme "$scheme"
+    fi
+}
+
+DESKTOP="$(printf '%s' "${XDG_CURRENT_DESKTOP:-}" | tr '[:upper:]' '[:lower:]')"
+
+case "$DESKTOP" in
+    *kde*|*plasma*)   apply_kde ;;
+    *gnome*|*ubuntu*)
+        if [ -n "$WAYLAND_DISPLAY" ]; then
+            reload busctl --user call org.gnome.Shell /org/gnome/Shell \
+                org.gnome.Shell Eval s 'Meta.restart("themes")'
+        else
+            restart gnome-shell --replace
+        fi
+        ;;
+    *xfce*)
+        reload xfce4-panel -r
+        reload xfdesktop --reload
+        ;;
+    *cinnamon*)       restart cinnamon --replace ;;
+    *mate*)           restart mate-panel --replace ;;
+    *budgie*)         restart budgie-panel --replace ;;
+    *pantheon*|*elementary*) restart io.elementary.wingpanel --replace ;;
+    *lxqt*)           restart lxqt-panel ;;
+    *lxde*|*lubuntu*) restart lxpanel ;;
+    *deepin*)         restart dde-desktop ;;
+    *cosmic*)         echo "post-checkout: COSMIC restart not supported yet" >&2 ;;
+    *hyprland*)       reload hyprctl reload ;;
+    *sway*)           reload swaymsg reload ;;
+    *i3*)             reload i3-msg reload ;;
+    *openbox*)        reload openbox --reconfigure ;;
+    *bspwm*)          reload bspc wm -r ;;
+    *awesome*)        reload awesome-client 'awesome.restart()' ;;
+    *dwm*)            echo "post-checkout: dwm - recompile/restart manually" >&2 ;;
+    *)
+        echo "post-checkout: no reload rule for \"$XDG_CURRENT_DESKTOP\"" >&2 ;;
+esac
+
+exit 0
