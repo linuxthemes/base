@@ -42,6 +42,16 @@ theme[upload_end]="#7fbbb3"
 theme[process_start]="#83c092"
 theme[process_mid]="#7fbbb3"
 theme[process_end]="#d699b6"
+# Process box banner colors
+theme[proc_pause_bg]="#e67e80"
+theme[proc_follow_bg]="#7fbbb3"
+theme[proc_banner_bg]="#d699b6"
+theme[proc_banner_fg]="#d3c6aa"
+
+# Process following attributes
+theme[followed_bg]="#7fbbb3"
+theme[followed_fg]="#d3c6aa"
+
 theme[gradient_color_0]="#2d353b"
 theme[gradient_color_1]="#343f44"
 theme[gradient_color_2]="#3d484d"
