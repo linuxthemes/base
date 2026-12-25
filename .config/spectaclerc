@@ -1,3 +1,6 @@
+[General]
+ocrLanguages=afr
+
 [ImageSave]
 lastImageSaveLocation=file://~/Pictures/Screenshots/Screenshot_20251203_144653.png
 translatedScreenshotsFolder=Screenshots

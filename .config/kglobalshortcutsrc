@@ -2,10 +2,11 @@
 _k_friendly_name=Activity Manager
 switch-to-activity-6757cd6b-1388-4d5f-8c2c-8b0252cbc303=none,none,Switch to activity "Default"
 switch-to-activity-a3d091b7-8c3d-44e2-aeaa-702befbe74bf=none,none,Switch to activity "Default"
+switch-to-activity-da94f860-7ef8-4605-8d69-6da95c974219=none,none,Switch to activity "Default"
 
 [KDE Keyboard Layout Switcher]
-Switch to Last-Used Keyboard Layout=Meta+Alt+L,Meta+Alt+L,Switch to Last-Used Keyboard Layout
-Switch to Next Keyboard Layout=Meta+Alt+K,Meta+Alt+K,Switch to Next Keyboard Layout
+Switch to Last-Used Keyboard Layout=Meta+Alt+L,Meta+Alt+L,
+Switch to Next Keyboard Layout=Meta+Alt+K,Meta+Alt+K,
 _k_friendly_name=Keyboard Layout Switcher
 
 [kaccess]
@@ -55,7 +56,7 @@ MoveZoomDown=none,none,Move Zoomed Area Downwards
 MoveZoomLeft=none,none,Move Zoomed Area to Left
 MoveZoomRight=none,none,Move Zoomed Area to Right
 MoveZoomUp=none,none,Move Zoomed Area Upwards
-Overview=Meta,Meta,Toggle Overview
+Overview=Meta+W,Meta+W,Toggle Overview
 Setup Window Shortcut=none,none,Setup Window Shortcut
 Show Desktop=Meta+D,Meta+D,Peek at Desktop
 Switch One Desktop Down=Meta+Ctrl+Down,Meta+Ctrl+Down,Switch One Desktop Down
@@ -208,24 +209,37 @@ view_zoom_out=Meta+-,Meta+-,Zoom Out
 
 [kwin][$InverseAction]
 Cycle Overview=Cycle Overview Opposite
+Cycle Overview Opposite=Cycle Overview
 Decrease Opacity=Increase Opacity
 MoveZoomDown=MoveZoomUp
+MoveZoomLeft=MoveZoomRight
 MoveZoomRight=MoveZoomLeft
+MoveZoomUp=MoveZoomDown
 Switch One Desktop Up=Switch One Desktop Down
 Switch One Desktop to the Left=Switch One Desktop to the Right
+Switch One Desktop to the Right=Switch One Desktop to the Left
 Switch Window Down=Switch Window Up
 Switch Window Left=Switch Window Right
+Switch Window Right=Switch Window Left
+Switch to Next Desktop=Switch to Previous Desktop
+Switch to Next Screen=Switch to Previous Screen
 Switch to Previous Desktop=Switch to Next Desktop
 Switch to Previous Screen=Switch to Next Screen
 Switch to Screen Below=Switch to Screen Above
 Switch to Screen to the Left=Switch to Screen to the Right
 Walk Through Windows=Walk Through Windows (Reverse)
+Walk Through Windows (Reverse)=Walk Through Windows
+Walk Through Windows Alternative=Walk Through Windows Alternative (Reverse)
 Walk Through Windows Alternative (Reverse)=Walk Through Windows Alternative
 Walk Through Windows of Current Application (Reverse)=Walk Through Windows of Current Application
+Walk Through Windows of Current Application Alternative=Walk Through Windows of Current Application Alternative (Reverse)
 Walk Through Windows of Current Application Alternative (Reverse)=Walk Through Windows of Current Application Alternative
+Window Grow Vertical=Window Shrink Vertical
 Window Lower=Window Raise
 Window One Desktop Down=Window One Desktop Up
 Window One Desktop to the Left=Window One Desktop to the Right
+Window One Desktop to the Right=Window One Desktop to the Left
+Window One Screen Down=Window One Screen Up
 Window One Screen Up=Window One Screen Down
 Window One Screen to the Left=Window One Screen to the Right
 Window Pack Down=Window Pack Up
@@ -235,6 +249,7 @@ Window Shrink Vertical=Window Grow Vertical
 Window to Next Screen=Window to Previous Screen
 Window to Previous Desktop=Window to Next Desktop
 view_zoom_in=view_zoom_out
+view_zoom_out=view_zoom_in
 
 [mediacontrol]
 _k_friendly_name=Media Controller
@@ -274,7 +289,7 @@ powerProfile=Battery\tMeta+B,Battery\tMeta+B,Switch Power Profile
 [plasmashell]
 Slideshow Wallpaper Next Image=none,none,Next Wallpaper Image
 _k_friendly_name=plasmashell
-activate application launcher=Alt+F1,Alt+F1,Activate Application Launcher
+activate application launcher=Meta\tAlt+F1,Meta\tAlt+F1,Activate Application Launcher
 activate next task manager entry=Meta+Ctrl+PgDown,Meta+Ctrl+PgDown,Activate Next Task Manager Entry
 activate previous task manager entry=Meta+Ctrl+PgUp,Meta+Ctrl+PgUp,Activate Previous Task Manager Entry
 activate task manager entry 1=Meta+1,Meta+1,Activate Task Manager Entry 1
@@ -289,7 +304,7 @@ activate task manager entry 8=Meta+8,Meta+8,Activate Task Manager Entry 8
 activate task manager entry 9=Meta+9,Meta+9,Activate Task Manager Entry 9
 clear history=none,none,Clear Notification History
 clear-history=none,none,Clear Clipboard History
-clipboard_action=none,none,Toggle Automatic Popping Up of Action Menu
+clipboard_action=Meta+Ctrl+X,none,Toggle Automatic Popping Up of Action Menu
 cycle-panels=Meta+Alt+P,Meta+Alt+P,Move keyboard focus between panels
 cycleNextAction=none,none,Next History Item
 cyclePrevAction=none,none,Previous History Item
