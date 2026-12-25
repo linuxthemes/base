@@ -30,6 +30,9 @@ sortMode=-1
 [Containments][144][Wallpaper][org.kde.image][General]
 Image=~/Pictures/github/1-github-universe.webp
 
+[Containments][146][Wallpaper][org.kde.image][General]
+Image=/home/user1/Pictures/github/3-github-aurora.webp
+
 [Containments][27]
 activityId=
 formfactor=2
