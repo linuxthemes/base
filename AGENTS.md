@@ -1,5 +1,10 @@
 # Agent Instructions
 
+
+- when making non color theme changes, apply to all branches
+- always check non theme changes are in sync across all branches
+- always check all programs themes are in sync
+
 ## Project Model
 - `$HOME` itself is the git repo; each theme branch is a complete desktop configuration. Theme branches are listed in `themes` (`base`, `nord`, `gruvbox`, `everforest`, `tokoyo`, `github`, `dracula`, `catppucino`, `hackerman`, `jade`, `matteblack`, `white`, `rosepine`). `main` and `master` are initial user-settings branches used by the installer, not theme configurations.
 - `themes` is the plain list of theme branches, not an executable script.
@@ -47,7 +52,6 @@ Defined in `.bashrc` (`# --- Themes ---`).
 | Theme list | `themes` |
 | Palette source of truth | `.config/theme/palette.json` |
 | Background sets | `Pictures/<theme>/` |
-| Consistency checker | `check-consistency` (on `testing`) |
 
 ---
 name: ask
