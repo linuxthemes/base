@@ -52,7 +52,6 @@ Defined in `.bashrc` (`# --- Themes ---`).
 | Theme list | `themes` |
 | Palette source of truth | `.config/theme/palette.json` |
 | Background sets | `Pictures/<theme>/` |
-| Consistency checker | `check-consistency` (on `testing`) |
 
 ---
 name: ask
